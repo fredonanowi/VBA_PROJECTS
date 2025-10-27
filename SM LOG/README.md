@@ -1,7 +1,7 @@
 # 📝 SM Log (Shift/Station Log Aggregator) — Excel + VBA
 
 ## 📘 Overview
-**SM Log** is an Excel/VBA tool that helps shift/operations teams assemble a **complete shift log/report** by:
+**SM Log** is an Excel/VBA tool that helps shift/operations team lead assemble a **complete shift log/report** by:
 - Validating the selected **time** and **shift**
 - Importing required log sheets from a list of **source files in the same folder**
 - Combining them into a single workbook under a **Log Report Generator** section
